@@ -31,7 +31,7 @@ OMDb API → Movie information provider
 
 
 📷 Screenshot
-![Movie-Finder-App].[screenshot.png]
+![Movie-Finder-App].(screenshot.png)
 
 
 
